@@ -1,0 +1,62 @@
+body {
+    font-family: 'Titillium Web', sans-serif;
+}
+.container {
+    max-width: 800px;
+    margin-top: 200px;
+    /* padding: 20px; */
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.add-product-form {
+    margin-bottom: 20px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.add-product-form label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.add-product-form input[type="text"],
+.add-product-form textarea,
+.add-product-form input[type="number"],
+.add-product-form select {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+.product-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: left; /* Выравнивание текста в таблице по левому краю */
+}
+
+.product-table th,
+.product-table td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+.product-table img {
+    float: left;
+    margin-right: 10px;
+}
+
+.product-table tr {
+    clear: both;
+}
+
+main .product-table { /* Более специфичный селектор */
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    text-align: left;
+}

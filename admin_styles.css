@@ -1,0 +1,51 @@
+header {
+    display: flex;
+    justify-content: space-between; /* Распределяем элементы по краям */
+    align-items: center;           /* Выравниваем по вертикали */
+    padding: 10px;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+}
+
+.main-nav {
+    margin-right: auto; /* Отступ справа от основного меню */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.main-nav li {
+    margin-right: 20px; /* Отступ между пунктами меню */
+}
+
+.admin-buttons {
+    margin: 0 20px; /* Отступ слева и справа от кнопок админа */
+    display: flex;
+    align-items: center;
+}
+
+.admin-buttons ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+}
+
+.admin-buttons li {
+    margin-right: 10px;
+}
+
+.icons {
+    display: flex;
+    align-items: center;
+}
+
+.icons a {
+    margin-left: 10px; /* Отступ между иконками */
+}
+
+/* ... (остальные ваши стили) ... */

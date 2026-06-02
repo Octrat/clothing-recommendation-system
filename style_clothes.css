@@ -1,0 +1,27 @@
+.product-catalog {
+  display: flex;
+  flex-direction: column;
+  margin-top: 100px;
+  margin-left: 100px;
+}
+.product-grid {
+  display: flex;
+  flex-wrap: wrap; /* Allows items to wrap onto the next line */
+  justify-content: space-around; /* Distributes space between items */
+}
+
+.product-item {
+  width: 30%; /* Adjust this percentage as needed */
+  box-sizing: border-box; /* Includes padding and border in the element's total width and height */
+  margin-bottom: 20px; /* Adds space between rows */
+  padding: 10px; /* Adds padding around the product */
+}
+
+.product-item img {
+  width: 300px; /* Makes images fill their container */
+  height: 450px; /* Maintains aspect ratio */
+  display: block; /* Prevents extra space below the image */
+}
+
+
+

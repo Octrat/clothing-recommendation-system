@@ -1,0 +1,7 @@
+# .gitignore
+*.log
+*.env
+/vendor/
+node_modules/
+.DS_Store
+docker-compose.override.yml

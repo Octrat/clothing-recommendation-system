@@ -1,0 +1,29 @@
+/* Стили для формы выбора даты */
+form {
+    margin-top: 20px; /* Отступ сверху для формы */
+}
+
+label {
+    display: block; /* Перенос метки на новую строку */
+    margin-bottom: 8px; /* Отступ снизу для метки */
+}
+
+input[type="date"] {
+    padding: 8px; /* Внутренний отступ для поля ввода даты */
+    border: 1px solid #ccc; /* Граница поля ввода */
+    border-radius: 4px; /* Закругление углов */
+}
+
+button {
+    margin-top: 10px; /* Отступ сверху для кнопки */
+    padding: 10px 15px; /* Внутренний отступ для кнопки */
+    background-color: #007BFF; /* Цвет фона кнопки */
+    color: white; /* Цвет текста кнопки */
+    border: none; /* Убираем границу */
+    border-radius: 4px; /* Закругление углов кнопки */
+    cursor: pointer; /* Указываем, что элемент кликабельный */
+}
+
+button:hover {
+    background-color: #0056b3; /* Цвет фона кнопки при наведении */
+}
